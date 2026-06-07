@@ -1,0 +1,32 @@
+{
+  "name": "agentforge",
+  "description": "Installs and maintains a development harness in any GitHub repository using GitHub Issues and standard open-source quality tools.",
+  "version": "1.5.0",
+  "author": {
+    "name": "Community"
+  },
+  "keywords": [
+    "harness",
+    "onboarding",
+    "github-issues",
+    "agent-assisted-development",
+    "guardrails",
+    "propagation",
+    "sync"
+  ],
+  "agents": [
+    "../../../../agents"
+  ],
+  "skills": [
+    "../../../../skills/agentforge-surveyor",
+    "../../../../skills/agentforge-foundation",
+    "../../../../skills/agentforge-scaffold",
+    "../../../../skills/agentforge-sentinel",
+    "../../../../skills/agentforge-current",
+    "../../../../skills/agentforge-ripple",
+    "../../../../skills/agentforge-plumb",
+    "../../../../skills/agentforge-blueprint",
+    "../../../../skills/agentforge-lighthouse",
+    "../../../../skills/agentforge-template"
+  ]
+}
